@@ -1,0 +1,7 @@
+{
+  "name": "AI Fashion Catalog Architect",
+  "description": "A comprehensive guide and architectural plan for building a mobile AI application that transforms clothing images into interactive catalogs with affiliate marketing capabilities, using free-tier resources.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
